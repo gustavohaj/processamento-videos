@@ -1,0 +1,15 @@
+com/gustavo/videoframe/domain/exception/VideoProcessingException.class
+com/gustavo/videoframe/domain/entity/FrameExtractionResult.class
+com/gustavo/videoframe/domain/entity/Video.class
+com/gustavo/videoframe/infrastructure/gateway/FFmpegFrameExtractorGateway.class
+com/gustavo/videoframe/infrastructure/handler/LambdaHandler.class
+com/gustavo/videoframe/application/gateway/StorageGateway.class
+com/gustavo/videoframe/domain/exception/StorageException.class
+com/gustavo/videoframe/application/gateway/ZipGateway.class
+com/gustavo/videoframe/domain/entity/Frame.class
+com/gustavo/videoframe/infrastructure/config/AppConfig.class
+com/gustavo/videoframe/application/gateway/FrameExtractorGateway.class
+com/gustavo/videoframe/domain/exception/FrameExtractionException.class
+com/gustavo/videoframe/infrastructure/gateway/S3StorageGateway.class
+com/gustavo/videoframe/infrastructure/gateway/JavaZipGateway.class
+com/gustavo/videoframe/application/usecase/ProcessVideoUseCase.class

@@ -1,0 +1,15 @@
+/home/gustavohaj/processamento-videos/video-frame-extractor/src/main/java/com/gustavo/videoframe/application/gateway/FrameExtractorGateway.java
+/home/gustavohaj/processamento-videos/video-frame-extractor/src/main/java/com/gustavo/videoframe/application/gateway/StorageGateway.java
+/home/gustavohaj/processamento-videos/video-frame-extractor/src/main/java/com/gustavo/videoframe/application/gateway/ZipGateway.java
+/home/gustavohaj/processamento-videos/video-frame-extractor/src/main/java/com/gustavo/videoframe/application/usecase/ProcessVideoUseCase.java
+/home/gustavohaj/processamento-videos/video-frame-extractor/src/main/java/com/gustavo/videoframe/domain/entity/Frame.java
+/home/gustavohaj/processamento-videos/video-frame-extractor/src/main/java/com/gustavo/videoframe/domain/entity/FrameExtractionResult.java
+/home/gustavohaj/processamento-videos/video-frame-extractor/src/main/java/com/gustavo/videoframe/domain/entity/Video.java
+/home/gustavohaj/processamento-videos/video-frame-extractor/src/main/java/com/gustavo/videoframe/domain/exception/FrameExtractionException.java
+/home/gustavohaj/processamento-videos/video-frame-extractor/src/main/java/com/gustavo/videoframe/domain/exception/StorageException.java
+/home/gustavohaj/processamento-videos/video-frame-extractor/src/main/java/com/gustavo/videoframe/domain/exception/VideoProcessingException.java
+/home/gustavohaj/processamento-videos/video-frame-extractor/src/main/java/com/gustavo/videoframe/infrastructure/config/AppConfig.java
+/home/gustavohaj/processamento-videos/video-frame-extractor/src/main/java/com/gustavo/videoframe/infrastructure/gateway/FFmpegFrameExtractorGateway.java
+/home/gustavohaj/processamento-videos/video-frame-extractor/src/main/java/com/gustavo/videoframe/infrastructure/gateway/JavaZipGateway.java
+/home/gustavohaj/processamento-videos/video-frame-extractor/src/main/java/com/gustavo/videoframe/infrastructure/gateway/S3StorageGateway.java
+/home/gustavohaj/processamento-videos/video-frame-extractor/src/main/java/com/gustavo/videoframe/infrastructure/handler/LambdaHandler.java
